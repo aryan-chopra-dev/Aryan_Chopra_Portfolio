@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { Bird, Island, Plane, Sky } from '../models';
 import { Loader } from '../components';
 import { projects } from '../constants';
-
+import AbstractKnot from '../components/AbstractKnot';
 const Home = () => {
   const [isRotating, setIsRotating] = useState(false);
   const featured = projects.filter((project) => project.featured).slice(0, 6);
@@ -21,7 +21,7 @@ const Home = () => {
           <p className="hero-manifesto">Information Security student building <strong>AI systems, backend products, and data-driven software</strong>—with a security-first engineering mindset.</p>
           <div className="hero-actions">
             <Link to="/projects" className="solid-button">Explore work ↗</Link>
-            <a href="https://drive.google.com/file/d/1OPJbi8uGGdf5xIf85i4ntfHcXrMWqrs0/view?usp=drive_link" target="_blank" rel="noreferrer" className="outline-button">Resume</a>
+            <a href="https://drive.google.com/file/d/1VlJ7X2JxqzmE7NuZLFGOoeg-NAGiuDen/view?usp=sharing" target="_blank" rel="noreferrer" className="outline-button">Resume</a>
           </div>
           <div className="hero-stats-modern">
             <div><span>8.95</span><small>CGPA</small></div>
@@ -30,7 +30,9 @@ const Home = () => {
           </div>
         </div>
         
-        
+        <div className="hero-visual">
+  <AbstractKnot />
+</div>
       </section>
 
       <section className="manifesto-section">

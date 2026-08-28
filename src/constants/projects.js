@@ -19,24 +19,25 @@ export const projects = [
       'Added a Loan Readiness Score using weighted profile, documents, co-applicant, university shortlist, and engagement signals.'
     ],
   },
-  {
-    slug: 'component-builder-tool',
-    name: 'AI Component Generator',
-    niche: ['AI', 'SDE'],
-    eyebrow: 'AI Developer Tool',
-    description: 'A production-style AI development environment that turns plain-English instructions and design data into modular React + Tailwind components with live editing and accessibility auditing.',
-    impact: 'Visual DOM editing + A/B design variants + accessibility checks',
-    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Gemini 2.5 Flash', 'React', 'axe-core'],
-    github: 'https://github.com/aryan-chopra-dev/Component-Builder-Tool',
+   {
+    slug: 'urban-disaster-digital-twin',
+    name: 'Urban Disaster Response Digital Twin',
+    niche: ['Data Science', 'ML', 'AI'],
+    eyebrow: 'Predictive + Prescriptive Analytics',
+    description: 'An end-to-end urban emergency decision-support platform combining spatial analytics, supervised learning, deep learning, NLP, graph models, reinforcement learning, optimisation, and GenAI.',
+    impact: '9.75× Lift@10% on calibrated XGBoost risk targeting',
+    stack: ['Python', 'Pandas', 'GeoPandas', 'PostGIS', 'XGBoost', 'Random Forest', 'LSTM', 'ResNet', 'GCN', 'DQN', 'OR-Tools', 'Streamlit'],
+    github: 'https://github.com/aryan-chopra-dev/Urban-Disaster-Response-Digital-Twin',
     featured: true,
-    metrics: ['DOM targeting', 'A/B variants', 'A11y audit', 'Figma JSON'],
+    metrics: ['2.27M zone-hours', '263 NYC zones', '0.980 ROC-AUC', '9.75× Lift'],
     highlights: [
-      'Implemented visual element targeting so an exact DOM node can be passed to the model for iterative changes instead of regenerating the whole UI.',
-      'Built strict brand constraints for colour, typography, radius and design-system enforcement.',
-      'Added an auto-modularization step that turns monolithic generated code into atomic React files.',
-      'Embedded axe-core audits plus mobile / tablet / desktop viewport validation into the generation workflow.'
+      'Expanded the spatial dataset to 2.27M zone-hour rows and redesigned the operational target around a 6-hour risk horizon.',
+      'Combined classical ML, calibration, statistical testing, NLP, computer vision, graph neural networks, and time-series modelling.',
+      'Built prescriptive response simulations and OR-Tools routing alongside Q-Learning and DQN dispatch policy benchmarking.',
+      'Added an agentic GenAI layer to turn model signals into operational summaries and resource recommendations.'
     ],
   },
+
   {
     slug: 'semantic-search',
     name: 'Semantic Search Engine with Intelligent Caching',
@@ -73,41 +74,44 @@ export const projects = [
       'Packaged the application with Docker and automated PowerPoint export for executive compliance findings.'
     ],
   },
+ 
   {
-    slug: 'urban-disaster-digital-twin',
-    name: 'Urban Disaster Response Digital Twin',
-    niche: ['Data Science', 'ML', 'AI'],
-    eyebrow: 'Predictive + Prescriptive Analytics',
-    description: 'An end-to-end urban emergency decision-support platform combining spatial analytics, supervised learning, deep learning, NLP, graph models, reinforcement learning, optimisation, and GenAI.',
-    impact: '9.75× Lift@10% on calibrated XGBoost risk targeting',
-    stack: ['Python', 'Pandas', 'GeoPandas', 'PostGIS', 'XGBoost', 'Random Forest', 'LSTM', 'ResNet', 'GCN', 'DQN', 'OR-Tools', 'Streamlit'],
-    github: 'https://github.com/aryan-chopra-dev/Urban-Disaster-Response-Digital-Twin',
+    slug: 'fims',
+    name: 'FIMS — File Integrity & Monitoring System',
+    niche: ['SDE', 'ML'],
+    eyebrow: 'Security Engineering',
+    description: 'A production-grade file integrity monitoring system with encrypted baselines, real-time watchers, ML anomaly detection and SIEM integrations.',
+    impact: 'Security telemetry from filesystem events to enterprise SIEM targets',
+    stack: ['Python', 'Streamlit', 'AES-256-GCM', 'PBKDF2', 'Watchdog', 'Isolation Forest', 'CEF', 'Syslog', 'Splunk HEC'],
+    github: 'https://github.com/aryan-chopra-dev/FIMS-File-Integrity-and-Monitoring-System',
     featured: true,
-    metrics: ['2.27M zone-hours', '263 NYC zones', '0.980 ROC-AUC', '9.75× Lift'],
+    metrics: ['AES-256-GCM', 'SHA-256', 'Isolation Forest', 'SIEM'],
     highlights: [
-      'Expanded the spatial dataset to 2.27M zone-hour rows and redesigned the operational target around a 6-hour risk horizon.',
-      'Combined classical ML, calibration, statistical testing, NLP, computer vision, graph neural networks, and time-series modelling.',
-      'Built prescriptive response simulations and OR-Tools routing alongside Q-Learning and DQN dispatch policy benchmarking.',
-      'Added an agentic GenAI layer to turn model signals into operational summaries and resource recommendations.'
+      'Encrypted baselines at rest using AES-256-GCM and PBKDF2-HMAC-SHA256 key derivation.',
+      'Implemented SHA-256 integrity checks with HMAC path binding to detect tampering and rename / swap attacks.',
+      'Added OS-level file watching and an Isolation Forest detector for burst, off-hours and high-risk extension behaviour.',
+      'Supported CEF, RFC 5424 Syslog and HTTP webhook delivery with batching and retries.'
+    ],
+  },  {
+    slug: 'component-builder-tool',
+    name: 'AI Component Generator',
+    niche: ['AI', 'SDE'],
+    eyebrow: 'AI Developer Tool',
+    description: 'A production-style AI development environment that turns plain-English instructions and design data into modular React + Tailwind components with live editing and accessibility auditing.',
+    impact: 'Visual DOM editing + A/B design variants + accessibility checks',
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Gemini 2.5 Flash', 'React', 'axe-core'],
+    github: 'https://github.com/aryan-chopra-dev/Component-Builder-Tool',
+    featured: true,
+    metrics: ['DOM targeting', 'A/B variants', 'A11y audit', 'Figma JSON'],
+    highlights: [
+      'Implemented visual element targeting so an exact DOM node can be passed to the model for iterative changes instead of regenerating the whole UI.',
+      'Built strict brand constraints for colour, typography, radius and design-system enforcement.',
+      'Added an auto-modularization step that turns monolithic generated code into atomic React files.',
+      'Embedded axe-core audits plus mobile / tablet / desktop viewport validation into the generation workflow.'
     ],
   },
-  {
-    slug: 'soca-analysis',
-    name: 'AI-Driven JEE Skill Assessment & SOCA Mentor',
-    niche: ['AI', 'ML', 'Data Science'],
-    eyebrow: 'Research-oriented EdTech AI',
-    description: 'A diagnostic learning system that combines multi-agent assessment, knowledge graphs, RAG, topic readiness scoring and explainable learning recommendations.',
-    impact: 'Connects structured diagnostics to personalized action plans',
-    stack: ['Python', 'Streamlit', 'FastAPI', 'FAISS', 'Sentence Transformers', 'NetworkX', 'HuggingFace', 'React'],
-    github: 'https://github.com/aryan-chopra-dev/SOCA-Analysis',
-    metrics: ['Multi-agent', 'Knowledge graph', 'RAG', 'Topic readiness'],
-    highlights: [
-      'Built academic, behavioural, wellness and recommendation agents that emit structured JSON outputs.',
-      'Used a knowledge graph to infer prerequisite gaps and downstream topic risk.',
-      'Implemented RAG retrieval with local embeddings and FAISS for contextual recommendations.',
-      'Computed readiness from accuracy, confidence alignment, revision freshness and difficulty handling.'
-    ],
-  },
+  
+  
   {
     slug: 'bank-ledger',
     name: 'Bank Ledger',
@@ -126,21 +130,20 @@ export const projects = [
     ],
   },
   {
-    slug: 'fims',
-    name: 'FIMS — File Integrity & Monitoring System',
-    niche: ['SDE', 'ML'],
-    eyebrow: 'Security Engineering',
-    description: 'A production-grade file integrity monitoring system with encrypted baselines, real-time watchers, ML anomaly detection and SIEM integrations.',
-    impact: 'Security telemetry from filesystem events to enterprise SIEM targets',
-    stack: ['Python', 'Streamlit', 'AES-256-GCM', 'PBKDF2', 'Watchdog', 'Isolation Forest', 'CEF', 'Syslog', 'Splunk HEC'],
-    github: 'https://github.com/aryan-chopra-dev/FIMS-File-Integrity-and-Monitoring-System',
-    featured: true,
-    metrics: ['AES-256-GCM', 'SHA-256', 'Isolation Forest', 'SIEM'],
+    slug: 'soca-analysis',
+    name: 'AI-Driven JEE Skill Assessment & SOCA Mentor',
+    niche: ['AI', 'ML', 'Data Science'],
+    eyebrow: 'Research-oriented EdTech AI',
+    description: 'A diagnostic learning system that combines multi-agent assessment, knowledge graphs, RAG, topic readiness scoring and explainable learning recommendations.',
+    impact: 'Connects structured diagnostics to personalized action plans',
+    stack: ['Python', 'Streamlit', 'FastAPI', 'FAISS', 'Sentence Transformers', 'NetworkX', 'HuggingFace', 'React'],
+    github: 'https://github.com/aryan-chopra-dev/SOCA-Analysis',
+    metrics: ['Multi-agent', 'Knowledge graph', 'RAG', 'Topic readiness'],
     highlights: [
-      'Encrypted baselines at rest using AES-256-GCM and PBKDF2-HMAC-SHA256 key derivation.',
-      'Implemented SHA-256 integrity checks with HMAC path binding to detect tampering and rename / swap attacks.',
-      'Added OS-level file watching and an Isolation Forest detector for burst, off-hours and high-risk extension behaviour.',
-      'Supported CEF, RFC 5424 Syslog and HTTP webhook delivery with batching and retries.'
+      'Built academic, behavioural, wellness and recommendation agents that emit structured JSON outputs.',
+      'Used a knowledge graph to infer prerequisite gaps and downstream topic risk.',
+      'Implemented RAG retrieval with local embeddings and FAISS for contextual recommendations.',
+      'Computed readiness from accuracy, confidence alignment, revision freshness and difficulty handling.'
     ],
   },
   {

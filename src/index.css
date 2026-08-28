@@ -92,8 +92,298 @@ button, input { font:inherit; }
 .niche-heading-row h2 { font-size:42px; margin-top:8px; }
 .niche-count { color:var(--soft); font-family:'DM Mono',monospace; font-size:10px; }
 .project-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
-.project-tile { border:1px solid var(--line); background:linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.008)); padding:24px; min-height:380px; display:flex; flex-direction:column; }
-.project-tile:hover { border-color:#35404a; transform:translateY(-2px); transition:.25s ease; }
+/* ============================================================
+   PROJECT RESULT HEADER
+============================================================ */
+
+.projects-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.projects-results-header h2 {
+  margin: 8px 0 0;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: .95;
+  letter-spacing: -.065em;
+}
+
+.projects-results-count {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: 'DM Mono', monospace;
+  color: var(--soft);
+  white-space: nowrap;
+}
+
+.projects-results-count strong {
+  color: var(--text);
+  font-size: 34px;
+  letter-spacing: -.06em;
+}
+
+.projects-results-count span {
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+
+
+/* ============================================================
+   PROJECT CARD UPDATES
+============================================================ */
+
+.tile-number {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--soft);
+}
+
+.project-impact {
+  margin-top: 22px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.project-impact strong {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.project-niches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.project-niches span {
+  padding: 6px 9px;
+
+  border: 1px solid var(--line);
+  border-radius: 999px;
+
+  color: var(--soft);
+
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+
+  text-transform: uppercase;
+  letter-spacing: .08em;
+
+  transition:
+    background .2s ease,
+    color .2s ease,
+    border-color .2s ease;
+}
+
+.project-niches span.project-niche-active {
+  border-color: var(--acid);
+  background: var(--acid);
+  color: #081006;
+}
+
+
+/* ============================================================
+   EMPTY STATE
+============================================================ */
+
+.empty-state {
+  min-height: 240px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  gap: 10px;
+
+  padding: 40px 0;
+
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+
+  color: var(--soft);
+}
+
+.empty-state strong {
+  color: var(--text);
+  font-size: 28px;
+  letter-spacing: -.04em;
+}
+
+.empty-state span {
+  font-size: 13px;
+}
+
+.empty-reset {
+  margin-top: 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   MOBILE
+============================================================ */
+
+@media (max-width: 700px) {
+
+  .projects-results-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .projects-results-header h2 {
+    font-size: 42px;
+  }
+
+  .projects-results-count {
+    padding-top: 5px;
+  }
+
+}.project-tile:hover { border-color:#35404a; transform:translateY(-2px); transition:.25s ease; }
+/* ============================================================
+   ABSTRACT ARCHITECTURAL HERO
+============================================================ */
+
+.abstract-knot {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  min-height: 620px;
+
+  overflow: hidden;
+
+  cursor: default;
+}
+
+.abstract-knot canvas {
+  display: block;
+
+  width: 100% !important;
+  height: 100% !important;
+}
+
+
+/* ============================================================
+   HERO VISUAL CONTAINER
+============================================================ */
+
+.hero-visual {
+  position: relative;
+
+  min-height: 700px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+
+/* ============================================================
+   SOFT AMBIENT LIGHT
+============================================================ */
+
+.hero-visual::before {
+  content: '';
+
+  position: absolute;
+
+  width: 520px;
+  height: 520px;
+
+  left: 50%;
+  top: 50%;
+
+  transform:
+    translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(199, 255, 61, 0.035),
+      transparent 68%
+    );
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+
+/* ============================================================
+   EDGE FADE
+============================================================ */
+
+.hero-visual::after {
+  content: '';
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  z-index: 2;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      transparent 38%,
+      rgba(7, 9, 12, 0.08) 60%,
+      rgba(7, 9, 12, 0.72) 100%
+    );
+}
+
+
+/* ============================================================
+   MOBILE
+============================================================ */
+
+@media (max-width: 900px) {
+
+  .hero-visual {
+    min-height: 520px;
+  }
+
+  .abstract-knot {
+    min-height: 520px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .hero-visual {
+    min-height: 430px;
+  }
+
+  .abstract-knot {
+    min-height: 430px;
+  }
+
+}
 .project-tile-top { display:flex; justify-content:space-between; gap:10px; }
 .tile-arrow { font-size:18px; color:var(--soft); }
 .project-tile h3 { font-size:30px; line-height:1; letter-spacing:-.055em; margin:50px 0 14px; }
@@ -173,3 +463,4 @@ button, input { font:inherit; }
   .modern-footer { flex-direction:column; }
   .modern-footer > div:last-child { text-align:left; }
 }
+
