@@ -12,8 +12,8 @@ export const experiences = [
     company_name: 'IIT Delhi',
     date: '2026',
     points: [
-      'Contributing to liver CT vessel segmentation research using deep learning and computer vision.',
-      'Experimenting with segmentation pipelines, masked inputs and ResNet-based models.',
+      'Contributing to research using deep learning and computer vision.',
+      'Experimenting with different models and Deep Learning Frameworks.',
       'Working with medical imaging workflows and quantitative model evaluation.'
     ],
   },
